@@ -1,0 +1,29 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+.env
+.vscode/
+
+data/processed/
+
+.pytest_cache/
+
+# Local MLflow tracking data may contain customer/model artifacts
+mlruns/
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+mlartifacts/
+
+logs/
+
+models/logistic_regression.joblib
+
+# Frontend build dependencies and output
+frontend/node_modules/
+frontend/dist/
+
+__pycache__/
+*.pyc
