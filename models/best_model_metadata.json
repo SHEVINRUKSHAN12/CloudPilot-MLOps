@@ -1,0 +1,14 @@
+{
+    "best_model": "Random Forest",
+    "selection_metric": "f1_score",
+    "python_version": "3.12.10",
+    "scikit_learn_version": "1.9.0",
+    "metrics": {
+        "accuracy": 0.7555081734186212,
+        "precision": 0.5284090909090909,
+        "recall": 0.7459893048128342,
+        "f1_score": 0.6186252771618626,
+        "roc_auc": 0.8261993259857845,
+        "training_time_seconds": 0.9579808000125922
+    }
+}
